@@ -1,0 +1,23 @@
+what is stream api?
+It is the process of collection data with some operation 
+
+why do we need Stream when we can have the traditional method to process data
+It is very easy to process data with the stream because it containse predefined functionality 
+and code maintainablilty and code reuseability will be there
+
+in traditional approach we need to write every logic 
+
+How stream process data ?
+source -> Source is a collection and stream has various other method. basically source is input to the pipeline of stream
+
+Intermediate Opertaion -> It transform every element from one form to another form It is the filter that always return stream. 
+						for example -> map(), filter() if we send input as stream then it will return stream. 
+							stream operation is lazy
+
+Terminal Operation -> It triggers the stream to execute. in the entire pipeline of stream api process there is only one terminal operation 
+and if terminal operation is executed then stream is consumed. it cannot be reused
+
+collection vs stream 
+collection stores the data
+collection has default method stream -> introduced in java 9
+where as stream is use to process the data
