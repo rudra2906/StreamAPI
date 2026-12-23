@@ -1,0 +1,38 @@
+/ Stream API /
+
+what  is stream API?
+
+stream Api is used to process data with some operation or filters 
+
+stream vs collection?
+Steam is used to process the data
+stream is intoduced in java 8 
+stream is also called as lazy 
+and 
+collection is used to store the data 
+
+map() vs filter()
+map() -> map transform the data form one state to another state, it output size remains same as input size 
+filter() -> filter transforms but output size differ from input size 
+
+when we have traditional approach why do we need the stream ?
+when we process data with traditional approach we use code . It is executed at that time only 
+
+In stream there are predefined functionality which is use to process the data which is in collection 
+and it is executed only when Terminate operation is executed based on the requirment
+
+Explain architecture of stream/ working of stream  ?
+source -> Which is the starting of the stream pipline where the input is given  => first collection is converted to stream object
+
+Intermediate operation -> In this transform the data from one state to another state 
+						In this operation the output is same as the input given, Stream is given and stream 
+						they are only triggered when the terminate operation is called 
+						example -> map(), filter()
+						
+						
+Terminate Operation -> It tiggers the intermediate operation. the return type is non stream 
+						either collection, or consumes like for each and so on
+						it is called once per stream pipeline 
+						
+why stream are called as lazy? 
+Because stream are only triggered or processes when they are called by the terminate operation.
