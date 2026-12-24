@@ -1,0 +1,45 @@
+what is stream API
+
+stream api is used to process the data with some functionality , filters 
+
+Stream vs collections
+stream is used to process data
+stream is lazy -> means when the treamiate operation is triggered at that time it is executed
+collection is used to store the data , it can process the data but it has limited functionality or need to use the traditional apprach
+
+pipline of stream 
+
+1. source -> it is the starting first collection need to be converted to stream 
+
+2. intermediate operations -> Stream object is processed with filters and functionality.
+								it transform data from one state to another with functionality 
+								it always return stream object
+								it is executed only when the terminate operation is called
+								
+3. Terminate opeartion -> It always returns the non stream object. 
+						it triggers the intermediate operation.
+						it is used once per stream pipline
+						other wise will get exception 
+						
+we have the traditional approach why to use the stream
+because to write traditional approach the code is executed line by line but in stream when that operation is require then only it terminate
+opeartion is called means it is lazy . also code maintainablity 
+
+map()-> Transform all data from one state to another state. output size remains same as input size. 
+filter() -> Transfor data which are true to another state. output size differ from input size
+flatMap() -> it converts the multidimentional collection to single dimentional collection
+distinct() -> it removes the duplicate form the collection 
+skip(n) -> it skips the first n from the collection 
+limit(n) -> keeping first n elements and skips elements after n 
+sorted() -> by default it sorts the elements in ascending order
+
+
+
+//partitionby
+//count vs collectors.couting 
+//chars 
+//maptoobj
+//second highest salary
+//frequency of each char
+
+first non repeating character
